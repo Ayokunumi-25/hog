@@ -10,6 +10,7 @@ body {
     width: 100vw;
     background-color:rgb(233, 231, 228);
     
+    
 }
 
 #top{
@@ -118,7 +119,8 @@ footer a i:hover{
   align-items: center;
   justify-content: space-between;
   padding: 10px 40px;
-  backdrop-filter: blur(6px); /* optional: adds a blur effect */
+  backdrop-filter: blur(6px); 
+/* optional: adds a blur effect */
 }
 .navbar-logo img{
     height:40px;
@@ -215,7 +217,7 @@ footer a i:hover{
   gap: 20px;
   color:#ffd700;
   font-family: 'Dancing Script', cursive;
-  background:#fff;
+  background:#000000;
   border-radius:20px;
   box-shadow:0 8px 32px rgba(32,73,106,0.6);
   font-size:2rem;
@@ -225,8 +227,8 @@ footer a i:hover{
 .aside-content:hover,
 .aside-content:focus-within,
 .aside-content p:hover,
-.aside-content span:hover
-{
+.aside-content span:hover{
+  cursor: pointer;
   transform: scale(1.04) translateY(-8px);
   box-shadow: 0 16px 48px rgba(32, 73, 106, 0.25);
 }
@@ -236,6 +238,7 @@ body {
 
 .programme-items {
     text-align: center;
+    display:inline-block;
 }
 #sec {
     background: linear-gradient(
@@ -244,21 +247,88 @@ body {
     );
     backdrop-filter: blur(10px) saturate(1.5);
     -webkit-backdrop-filter: blur(10px) saturate(1.5);
+    
 }
 .programme-item {
-  background: linear-gradient(rgba(32,73,106,0.5), rgba(32,73,106,0.5)), url('../images/.jpg') center center/cover no-repeat;
-  border-radius: 20px;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(32,73,106,0.5)), url('../images/parallaxchurch.jpg') center center/cover no-repeat;
   box-shadow: 0 8px 32px rgba(32,73,106,0.3);
   color: #fff;
-  padding: 60px 40px;
+  padding:70px 40px;
   margin: 40px 0;
   width: 100%;
   position: relative;
   z-index: 1;
-  min-height: 400px;
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position:relative;
+
 }
 .programme-container{
   width: 100%;
-  padding: 0 20px;
+  padding: 0;
   
+}
+.programme h3{
+  text-align:center;
+  color:#20496a;
+  font-size:2rem;
+  font-weight:bold;
+  margin-bottom:20px;
+  text-decoration:underline;
+  text-decoration-color:#333333;
+}
+
+.date-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 10px;
+  padding: 15px;
+  background: #000000;
+  border-radius: 10px;
+}
+
+.date-number {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffd700;
+}
+
+.date-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.month, .day {
+  font-size: 1rem;
+  color: #fff;
+}
+
+.event-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  color: #fff;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+
+.date-container:hover{
+  transition: 0.5s ease-in-out;
+  transform: scale(1.05);
+}
+
+.date-container {
+  transition: transform 0.3s ease-out;
+  will-change: transform;
+}
+.event-title:hover{
+  color:red;
 }
